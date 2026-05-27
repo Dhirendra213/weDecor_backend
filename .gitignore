@@ -1,5 +1,6 @@
 # Dependencies
 node_modules/
+scripts/seedAdmin.js
 
 # Environment variables
 .env
