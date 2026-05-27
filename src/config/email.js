@@ -51,7 +51,7 @@ const sendReplyEmail = async ({
     <body>
       <div class="container">
         <div class="header">
-          <h1>🌸 weDecor</h1>
+          <h1>🌸 weDecore</h1>
           <p>Making Every Moment Beautiful</p>
         </div>
         <div class="body">
@@ -72,12 +72,12 @@ const sendReplyEmail = async ({
           </p>
           <p style="color: #1A1A2E; font-weight: 600; margin-top: 24px;">
             Warm regards,<br>
-            <span style="color: #8B2252;">The weDecor Team</span>
+            <span style="color: #8B2252;">The weDecore Team</span>
           </p>
         </div>
         <div class="footer">
-          <p>© ${new Date().getFullYear()} weDecor. All rights reserved.</p>
-          <p><a href="#">www.wedecor.com</a></p>
+          <p>© ${new Date().getFullYear()} weDecore. All rights reserved.</p>
+          <p><a href="https://wedecore.netlify.app">weDecore website</a></p>
         </div>
       </div>
     </body>
@@ -85,9 +85,9 @@ const sendReplyEmail = async ({
   `;
 
   const mailOptions = {
-    from: `"weDecor" <${process.env.EMAIL_USER}>`,
+    from: `"weDecore" <${process.env.EMAIL_USER}>`,
     to,
-    subject: subject || "Reply from weDecor - Your Decoration Inquiry",
+    subject: subject || "Reply from weDecore - Your Decoration Inquiry",
     html: htmlContent,
     replyTo: process.env.EMAIL_USER,
   };

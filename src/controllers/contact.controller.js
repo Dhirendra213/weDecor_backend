@@ -117,7 +117,7 @@ export const replyToContact = asyncHandler(async (req, res) => {
     await sendReplyEmail({
       to: contact.email,
       customerName: contact.name,
-      subject: `Re: Your ${contact.eventType} Decoration Inquiry — weDecor`,
+      subject: `Re: Your ${contact.eventType} Decoration Inquiry — weDecore`,
       replyMessage: replyMessage.trim(),
       originalMessage: contact.message,
     });

@@ -52,7 +52,7 @@ app.use("/api/contact", contactRoutes);
 app.get("/api/health", (req, res) => {
   res.status(200).json({
     success: true,
-    message: "weDecor API is running 🌸",
+    message: "weDecore API is running 🌸",
     timestamp: new Date().toISOString(),
   });
 });

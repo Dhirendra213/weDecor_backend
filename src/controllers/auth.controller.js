@@ -43,7 +43,7 @@ export const register = asyncHandler(async (req, res) => {
         avatar: user.avatar,
       },
       token,
-    }, "Registration successful! Welcome to weDecor.")
+    }, "Registration successful! Welcome to weDecore.")
   );
 });
 
